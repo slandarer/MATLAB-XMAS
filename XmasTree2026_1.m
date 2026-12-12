@@ -27,7 +27,8 @@ zl = zl + ~m*.1;
 zw = [.09, .09, -.4, -.4];
 rw = [0, .1, .2, 0];
 
-pl = {zl, [64,135,84]./255, 'EdgeColor',[49,93,40]./255, 'LineWidth',1};
+pl = {zl, [148,205,108]./255, 'EdgeColor',[49,93,40]./255, 'LineWidth',1};
+% pl = {zl, [64,135,84]./255, 'EdgeColor',[49,93,40]./255, 'LineWidth',1};
 pw = {zw, [141,70,54]./255, 'EdgeColor',[56,21,14]./255, 'LineWidth',1};
 for k = 2:length(t)
     % Draw leaves (绘制树叶)
